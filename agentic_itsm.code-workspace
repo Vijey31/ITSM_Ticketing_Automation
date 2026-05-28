@@ -1,0 +1,16 @@
+{
+    "folders": [
+        {
+            "path": "orchestrator_service",
+            "name": "AI Orchestrator (Port 8000)"
+        },
+        {
+            "path": "enterprise_infra_service",
+            "name": "Mock Infrastructure (Port 8001)"
+        }
+    ],
+    "settings": {
+        "python.defaultInterpreterPath": "~/miniconda3/envs/agentic_poc/bin/python",
+        "python.analysis.typeCheckingMode": "basic"
+    }
+}
